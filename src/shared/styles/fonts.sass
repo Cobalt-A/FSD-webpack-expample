@@ -1,0 +1,11 @@
+@mixin font($fname, $fstyle, $fweight, $furl)
+  @font-face
+    font-family: $fname
+    font-style: $fstyle
+    font-weight: $fweight
+    src: url($furl) format('woff2')
+
+@include font('Poppins', normal, 400, '@src/shared/styles/fonts/Poppins-Regular.woff2')
+@include font('Poppins', normal, 500, '@src/shared/styles/fonts/Poppins-Medium.woff2')
+@include font('Poppins', normal, 600, '@src/shared/styles/fonts/Poppins-SemiBold.woff2')
+@include font('Poppins', normal, 700, '@src/shared/styles/fonts/Poppins-Bold.woff2')

@@ -1,0 +1,58 @@
+.button
+    display: flex
+    align-items: center
+    justify-content: center
+    transition: .3s
+    position: relative
+    outline: none
+    border: none
+    cursor: pointer
+    background: none
+    &_filled
+        --bg-color: var(--gray-400)
+        --color: var(--white)
+        padding: 10px 12px
+        background-color: var(--bg-color)
+        border-radius: 8px
+        color: var(--white)
+        font-size: 13px
+        font-weight: 600
+        line-height: 20px
+        letter-spacing: 0.48px
+        height: 40px
+        &:hover
+            --bg-color: var(--gray-300)
+        &:active
+            --bg-color: var(--gray-200)
+
+    &_outline
+        --border-color: var(--gray-300)
+        --color: var(--gray-400)
+        padding: 10px 12px
+        border-radius: 8px
+        border: 1px solid var(--border-color)
+        color: var(--color)
+        font-size: 13px
+        font-weight: 600
+        line-height: 20px
+        letter-spacing: 0.48px
+        height: 40px
+        &:hover
+            --border-color: var(--gray-200)
+            --color: var(--accent-400)
+        &:active
+            --border-color: var(--accent-400)
+            --color: var(--accent-400)
+
+    &_flattened
+        padding: 4px 32px 4px 8px
+        border: 1px solid var(--gray-300)
+        &:hover
+            border: 1px solid var(--gray-200)
+            color: var(--accent-400)
+        &:active
+            border: 1px solid var(--accent-400)
+            color: var(--accent-400)
+
+    &_icon
+        padding: 10px
